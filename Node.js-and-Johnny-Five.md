@@ -13,5 +13,6 @@
 <li>Click the "Upload" button and wait till the upload finishes</li>
 <li>Open Terminal and change the working directory to your cloned project folder</li>
 <li>Enter "node app.js"</li>
-<li>Press your fingers on the temperature sensor, in a few seconds, you will see temperature values </li>
+<li>Press your fingers on the temperature sensor, in a few seconds, you will see temperature values show up in terminal</li>
+<li>Move the alcohol sensor close to the opening of a wine bottle/beer bottle/rubbing alcohol, in a few seconds, you will see alcohol values show up in terminal</li>
 </ol>
